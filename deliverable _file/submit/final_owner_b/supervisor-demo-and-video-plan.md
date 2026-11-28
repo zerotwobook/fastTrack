@@ -16,13 +16,8 @@ Working draft prepared by B (`@Atip-Infa`) for [Issue #38 (`R3-B04`)](https://gi
 | `3:10–3:45` Engineering QA, CI & traceability wrap | B | Show concise summary visual: clean `Project_code/` modular layout, CI `test-and-docker` pass counts, `F08-STS-04` & `T-26` excerpts, two cross-sprint Issue/PR/review/release chains (S2 `#118` + S3 `#134`), and Final UAT status (`#36`). | Connect automated regressions (`unit`, `postgres:16.8` runtime, legacy tag upgrades, Unix-socket images, browser/accessibility widths `320–1440px` + `200%` zoom) directly to Final release readiness. |
 | `3:45–4:00` Closeout | A + B | Recap completion status, honest known limitations/remaining scope, and immutable release tag/URL reference. | Joint sign-off on Final assessed delivery boundaries. |
 
-## PDF, video & G6 verification checklist (Markdown assembly gate)
+## Recorded demonstration and closeout
 
-Do **not** generate or export the final course PDF until joint **Part E** video recording against `v1.0.0-final` (`d0f3f9f8`) finishes (Joint **G4 (`#36`)** and Joint **G5 (`#152`)** are closed & accepted). Complete every check below during assembly under `#38` and joint sign-off under `#39`:
-
-- [ ] **Duration rule clarified:** Verify official Final video time limit (`4 min` vs `10 min`) in course announcements before finalizing edit (`<= 4:00` current provisional cut).
-- [ ] **Joint presenter presence:** Confirm both Member A and Member B appear/present together cleanly in the final video as required by the Final handout.
-- [ ] **Version & URL consistency:** Cover page, one-page release summary, Parts A–E, release manifest, video title/description, and timestamps all match the exact Final `main` commit SHA, tag, serving revision, and public URL.
-- [ ] **Full PDF visual QA (`G6`):** Assemble one self-contained English Markdown source, export PDF, inspect **every single rendered page** for clipping, readable screenshots, accurate Table of Contents / page numbers / captions, clickable links, truthful AI/contribution statement, and zero secrets (`PASSWORD`, cookies, CSRF tokens, DB URLs).
-- [ ] **Video playback & public access check:** Verify YouTube visibility (`Unlisted` or `Public` per submission rules), clear audio/captions, working timestamps in description, and incognito reviewer accessibility.
-- [ ] **Authorized submission receipt:** Follow exact official course filename and channel before **13 December 2026, 23:59 Asia/Bangkok**; record submission time/receipt only after user-authorized upload/submission.
+- Both members appear in the [joint demonstration](https://youtu.be/yTT1OpPIbqo). It runs 2:08 and identifies the assessed application as version 1.0 Final.
+- The report owner confirmed playback to completion while signed out. The [timestamp index](https://github.com/zerotwobook/fastTrack/blob/53533281186fd695a98cd657313deac7d95f8d47/deliverable%20_file/submit/final_owner_a/demonstration-video.md) records the available audio and playback evidence.
+- The project owner confirmed the course submission. Joint package acceptance and GitHub publication are tracked in [G6](https://github.com/zerotwobook/fastTrack/issues/39).
