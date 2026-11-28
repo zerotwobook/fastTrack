@@ -36,7 +36,7 @@ The links point to representative moments checked against the supplied `final.mp
 
 ## Verification and handoff
 
-- On 28 November 2026, a signed-out browser played the opening and started playback from the direct links at 1:04 and 1:50. The player reported a duration of 128.501 seconds. Playback stopped with a player error during longer runs. Complete signed-out playback and caption quality review remain open. [YouTube demonstration](https://youtu.be/yTT1OpPIbqo)
+- On 28 November 2026, a signed-out browser played the opening and started playback from the direct links at 1:04 and 1:50. The player reported a duration of 128.501 seconds. Playback stopped with a player error during longer runs. The report owner confirmed complete signed-out playback later that day. Caption quality review remains open. [YouTube demonstration](https://youtu.be/yTT1OpPIbqo)
 - The supplied `final.mp4` measured 128.45 seconds and decoded fully at 1920 × 1080, 30 fps, with stereo AAC audio. Visual checks confirmed the joint appearance and the screens in the index. On 28 November 2026, the production readiness endpoint and assessed Git tag both reported the full commit listed above.
 - Offline transcription of the supplied closing audio and the public automatic transcript both identify the release as version 1.0 Final near [2:01](https://youtu.be/yTT1OpPIbqo?t=121). The exact Git tag and commit are recorded in the [production release record](production-release.md).
-- B can incorporate this timestamp index and the release summary entry into the assembled report. Joint package review and the submission receipt belong to [G6](https://github.com/zerotwobook/fastTrack/issues/39).
+- The assembled report uses this timestamp index and release summary entry. The project owner confirmed the course submission. The joint package and repository closeout are tracked in [G6](https://github.com/zerotwobook/fastTrack/issues/39).
