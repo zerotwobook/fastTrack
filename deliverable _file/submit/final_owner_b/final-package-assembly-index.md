@@ -22,4 +22,4 @@ Prepared by [@Atip-Infa](https://github.com/Atip-Infa) under [R3-B04](https://gi
 | D. Final QA and Product DoD | 20 | [Release, UAT, and readiness evidence](qa-dod-readiness-draft.md) |
 | E. Demonstration video | 10 | [Joint demonstration](https://youtu.be/yTT1OpPIbqo) · [Supervisor recording plan](supervisor-demo-and-video-plan.md) |
 
-The documentation integration and joint closeout remain tracked in [#37](https://github.com/zerotwobook/fastTrack/issues/37), [#38](https://github.com/zerotwobook/fastTrack/issues/38), and [#39](https://github.com/zerotwobook/fastTrack/issues/39).
+The Final documentation merged into `staging/sprint-3` through [PR #148](https://github.com/zerotwobook/fastTrack/pull/148) and [PR #149](https://github.com/zerotwobook/fastTrack/pull/149). Remaining evidence review and joint publication are tracked in [#38](https://github.com/zerotwobook/fastTrack/issues/38) and [#39](https://github.com/zerotwobook/fastTrack/issues/39).
