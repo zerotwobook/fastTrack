@@ -10,6 +10,8 @@ Prepared by [@Atip-Infa](https://github.com/Atip-Infa) under [R3-B04](https://gi
 | Tests and deployment | Final CI recorded 483 checks and seven legacy upgrade cases passing. Independent UAT passed 8/8 on Cloud and 8/8 locally against the accepted candidate. [Final CI](https://github.com/zerotwobook/fastTrack/actions/runs/45394655337) · [UAT](https://github.com/zerotwobook/fastTrack/issues/36) · [Deployment](https://github.com/zerotwobook/fastTrack/actions/runs/45394655431) |
 | Video | [Joint YouTube demo, 2:08](https://youtu.be/yTT1OpPIbqo) · [Timestamp and playback evidence](https://github.com/zerotwobook/fastTrack/blob/53533281186fd695a98cd657313deac7d95f8d47/deliverable%20_file/submit/final_owner_a/demonstration-video.md) |
 | Submission | The project owner confirmed course submission. The report is available to assigned reviewers in LEB2. [Delivery checkpoint](https://github.com/zerotwobook/fastTrack/issues/39) |
+| Submitted Final report | [Final Project Delivery PDF](../d_final/fastTrack%20Final%20Project%20Delivery.pdf) |
+| Editable files | [Word A4](../../../output/documents/final/fastTrack_Final_Project_Delivery_A4.docx) · [Canva A4 PowerPoint](../../../output/documents/final/fastTrack_Final_A4_Canva.pptx) · [Revised PowerPoint](../../../output/documents/final/fastTrack_Final_Project_Delivery_Revised.pptx) |
 | Known limitations | [Defect, limitation and technical debt register](qa-dod-readiness-draft.md#known-defects-limitations-and-technical-debt-register) |
 
 ## Report navigation
