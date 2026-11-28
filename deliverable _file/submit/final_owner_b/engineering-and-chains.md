@@ -11,7 +11,7 @@ B (@Atip-Infa) prepared this engineering and team evidence for [R3-B04](https://
 | Member A | Supapanya Yathip (GitHub `@zerotwobook`) |
 | Member B | Atip Infa-udom (GitHub `@Atip-Infa`) |
 | Repository | <https://github.com/zerotwobook/fastTrack> |
-| Active UAT staging candidate | `staging/sprint-3` at `046310d288859ee42745a043369498d5d646d6c9` ([Staging CI `45039631042`](https://github.com/zerotwobook/fastTrack/actions/runs/45039631042)) |
+| Accepted G4 UAT candidate | `staging/sprint-3` at `046310d288859ee42745a043369498d5d646d6c9` ([Staging CI `45039631042`](https://github.com/zerotwobook/fastTrack/actions/runs/45039631042)) |
 | Final `main` tag / commit / Cloud Run URL | Tag **`v1.0.0-final`** · `d0f3f9f8455e5e9c3d2047a2b1e1d1b41920d1af` -> <https://fasttrack-app-kpx7au3w2a-as.a.run.app> (`fasttrack-app-00006-wzh`, `100%` traffic via [Deploy `45394655431`](https://github.com/zerotwobook/fastTrack/actions/runs/45394655431), identical G4 tree `693e8fa6`; **`#152` Closed / G5 ACCEPTED**) |
 
 ## Sprint 1–3 delivery and release history

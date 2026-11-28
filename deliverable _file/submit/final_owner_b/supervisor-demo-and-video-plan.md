@@ -1,6 +1,6 @@
 # Supervisor demonstration script and video/PDF assembly plan (Part E draft)
 
-Working draft prepared by B (`@Atip-Infa`) for [Issue #38 (`R3-B04`)](https://github.com/zerotwobook/fastTrack/issues/38) to pair cleanly with A's Student demonstration script in [PR #148](https://github.com/zerotwobook/fastTrack/pull/148). **Provisional timing plan (`<= 4:00` total):** per `workflow/03_SPRINT3_D2_FINAL.md` section 10, original course sources conflict between four and ten minutes — verify official course clarification before recording or exporting.
+B prepared this walkthrough (`@Atip-Infa`) for [Issue #38 (`R3-B04`)](https://github.com/zerotwobook/fastTrack/issues/38) to accompany A's Student demonstration script in [PR #148](https://github.com/zerotwobook/fastTrack/pull/148). The original outline used a four-minute target because the course materials state four- and ten-minute limits.
 
 ## Joint narration timeline & B walkthrough script
 
