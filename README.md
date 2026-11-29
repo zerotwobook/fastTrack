@@ -13,6 +13,10 @@ fastTrack serves two authenticated roles (**Student** and **Supervisor**) over o
 
 See [the technical guide](Project_code/README.md) for verified toolchain requirements, installation, configuration, run/build commands, and isolated PostgreSQL test suites, and [the deployment guide](docs/labs/lab-05/deployment.md) for container, Compose, CI/CD, and Cloud Run operations.
 
+## Final delivery
+
+The assessed application release is `v1.0.0-final` at `d0f3f9f8`. The delivery guide includes the deployed application, demonstration video, and verification evidence. [Assessed source](https://github.com/zerotwobook/fastTrack/tree/v1.0.0-final) · [Final Delivery guide](deliverable%20_file/submit/final_owner_b/final-package-assembly-index.md)
+
 ## Development guide
 
 Team onboarding, task allocation, AI instructions, and GitHub workflow rules are in [DEVELOPMENT_README.md](DEVELOPMENT_README.md).
